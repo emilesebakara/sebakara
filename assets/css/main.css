@@ -2653,7 +2653,7 @@ input, select, textarea {
 }
 /* Force background image on Intro section */
 #top {
-  background-image: url("../../images/background.jpg") !important;
+  background-image: url("../../Images/background.jpg") !important;
   background-size: cover !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
